@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+</head>
+
+<body>
+
+    <form action="" onsubmit="formsubmit(event)">
+        <input type="email" id="email" placeholder="Enter Email">
+        <input type="password" id="password" placeholder="Enter Password">
+        <input type="submit" value="Login Now">
+        <p id="error" style="color:red;"></p>
+    </form>
+
+    <script>
+        function formsubmit(event) {
+            event.preventDefault();
+
+            let email = document.getElementById('email').value;
+            let password = document.getElementById('password').value;
+            let error = document.getElementById('error');
+
+            error.textContent = "";
+
+            if (email === "") {
+                error.textContent = "Enter your email";
+            } else if (password === "") {
+                error.textContent = "Enter your password";
+            } else {
+                error.style.color = "green";
+                error.textContent = "Successfully login completed";
+            }
+
+            console.log(email, password);
+        }
+    </script>
+</body>
+
+</html>

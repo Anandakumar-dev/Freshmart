@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresh Mart - Contact Us</title>
+
+<!-- Bootstrap 5 CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* Animated Gradient Background */
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(-45deg, #28a745, #20c997, #198754, #34d399);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Gradient Animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Glass Card Effect */
+.contact-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #fff;
+}
+
+/* Input Styling */
+.form-control,
+.form-select {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: #fff;
+}
+
+.form-control::placeholder {
+    color: #e9ecef;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: none;
+    color: #fff;
+}
+
+/* Button Styling */
+.btn-custom {
+    background: #fff;
+    color: #198754;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.btn-custom:hover {
+    background: #198754;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Fade In Animation */
+.fade-in {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+label {
+    font-weight: 500;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container fade-in">
+    <div class="row justify-content-center">
+        <div class="col-lg-6">
+
+            <div class="contact-card p-4 shadow-lg">
+
+                <h2 class="text-center mb-4 fw-bold">Contact Fresh Mart</h2>
+
+                <form action="contact_pro.php" method="POST">
+
+                    <div class="mb-3">
+                        <label>Full Name</label>
+                        <input type="text" class="form-control" name="full_name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Email Address</label>
+                        <input type="email" class="form-control" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Phone Number</label>
+                        <input type="tel" class="form-control" name="phone" placeholder="Enter your phone number">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Order ID (Optional)</label>
+                        <input type="text" class="form-control" name="order_id" placeholder="Enter your order ID">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Subject</label>
+                        <select class="form-select" name="subject" required>
+                            <option value="">Select Subject</option>
+                            <option value="order_query">Order Related Query</option>
+                            <option value="product_issue">Product Issue</option>
+                            <option value="delivery_issue">Delivery Issue</option>
+                            <option value="refund_request">Refund Request</option>
+                            <option value="general_enquiry">General Enquiry</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-4">
+                        <label>Your Message</label>
+                        <textarea class="form-control" name="message" rows="4" placeholder="Write your message..." required></textarea>
+                    </div>
+
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-custom btn-lg">
+                            Send Message
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
